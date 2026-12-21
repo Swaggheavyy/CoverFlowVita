@@ -2,7 +2,7 @@
 
 **The coolest thing on your PS Vita: your whole game library as real 3D cases, and everything a homebrew Vita needs, in one app.**
 
-### [⬇ Download CoverFlow Vita v1.0](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.1](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 CoverFlow Vita will always be free. If you enjoy it, feel free to support me on
 [Ko-fi](https://ko-fi.com/swaggheavyy). Made by **SwaggHeavyy**.
@@ -12,11 +12,50 @@ Got a PS3 or a PSP too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/Cove
 
 ![Liquid Glass: the cover flow, Play, and a tooltip for new users](docs/screenshots/liquid-glass.png)
 
+### What's new in 1.1
+
+| | |
+|---|---|
+| ![PS Vita library in 1.1](docs/screenshots/v1.1-ps-vita.png) | ![Nintendo 3DS library in 1.1](docs/screenshots/v1.1-3ds.png) |
+| ![The quick menu: hold the PS button](docs/screenshots/v1.1-quick-menu.png) | ![Settings, with NEW stickers on what's new](docs/screenshots/v1.1-settings.png) |
+| ![PSP library in 1.1](docs/screenshots/v1.1-psp.png) | ![Super Nintendo library in 1.1](docs/screenshots/v1.1-snes.png) |
+
+- **Launcher Mode replaces the LiveArea.** Games start straight from CoverFlow Vita: no LiveArea pages or gate
+  animation in between (they're kept off the screen), and the PS button brings you back.
+- **Starts in about a second**, with your library ready about a second later.
+- **The PS button is yours.** A press takes you to the tab you choose (Settings > Controls). In a game it brings you
+  back to CoverFlow Vita, or asks first if you'd rather (Settings > System > PS Button in a Game).
+- **Hold PS for the quick menu**: Flight Mode, Wi-Fi (tap to switch it, hold for its settings), Bluetooth,
+  brightness, music, and your battery, in bubbly liquid glass.
+- **A lock screen of its own** after a minute asleep: peel it away.
+- **Internet**: a built-in web browser, web search, and Swagg Hub on Discord. Add the globe to your Home screen in
+  Settings > Look.
+- **A battery ring** in the top bar (with a charging animation). The clock and globe take your UI colour, and the top
+  bar fades back when you leave it alone.
+- **Tooltips point** at what they're talking about, and **NEW stickers** show what's new until you've found it.
+- **Send Feedback** from Settings > System. The **Emulator Store** is coming soon.
+- **Nothing else to install.** The shaders come ready-made (no shader compiler needed), and everything Launcher Mode
+  needs is inside the VPK.
+
 | | |
 |---|---|
 | ![Crossbar, the PS3-style interface](docs/screenshots/crossbar.png) | ![An open case: the game card and its menu](docs/screenshots/case-open.png) |
 | ![The Background picker](docs/screenshots/background-picker.png) | ![The UI Colour picker](docs/screenshots/colour-picker.png) |
 | ![The Sound Style picker](docs/screenshots/sound-style.png) | ![Settings](docs/screenshots/settings.png) |
+
+### Every library
+
+Every console gets its own tab, with its own real cases. Only the consoles you have games for get a tab.
+
+| | |
+|---|---|
+| ![All](docs/screenshots/library-all.png)<br>**All**: every game, each case its real size | ![PS Vita](docs/screenshots/library-ps-vita.png)<br>**PS Vita** |
+| ![PSP](docs/screenshots/library-psp.png)<br>**PSP** (Adrenaline) | ![PS3](docs/screenshots/library-ps3.png)<br>**PS3** (Vita ports) |
+| ![PS2](docs/screenshots/library-ps2.png)<br>**PS2** (Vita ports) | ![PS1](docs/screenshots/library-ps1.png)<br>**PS1** (Adrenaline) |
+| ![Homebrew](docs/screenshots/library-homebrew.png)<br>**Homebrew** | ![Nintendo 3DS](docs/screenshots/library-3ds.png)<br>**Nintendo 3DS** |
+| ![Nintendo DS](docs/screenshots/library-ds.png)<br>**Nintendo DS** | ![Game Boy](docs/screenshots/library-game-boy.png)<br>**Game Boy, Color and Advance** |
+| ![Nintendo 64](docs/screenshots/library-n64.png)<br>**Nintendo 64** | ![Super Nintendo](docs/screenshots/library-snes.png)<br>**Super Nintendo** |
+| ![Apps](docs/screenshots/library-apps.png)<br>**Apps**: your apps as bubbles | |
 
 **Up and running in two minutes:**
 
@@ -24,8 +63,8 @@ Got a PS3 or a PSP too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/Cove
 2. Copy it to your Vita (VitaShell: USB or FTP) and install it with VitaShell.
 3. Open **CoverFlow Vita** from its bubble. It finds your games and downloads their covers over Wi-Fi.
 
-Needs a homebrew-enabled PS Vita or PS TV (HENkaku / Ensō) and the shader compiler `libshacccg.suprx`
-(install it once with ShaRKF00D; CoverFlow Vita tells you if it's missing).
+Needs a homebrew-enabled PS Vita or PS TV (HENkaku / Ensō). Nothing else: no shader compiler, and Launcher Mode
+installs its own parts.
 
 ---
 
