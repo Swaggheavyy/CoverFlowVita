@@ -1,0 +1,333 @@
+CFVPLUGINS 1
+P	kubridge	E	-	-	-	Kubridge	TheOfficialFloW, bythos14	0.3.1	Most ports of Android and PC games need this one.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/kubridge.skprx	11630	5c099135	ur0:tai/kubridge.skprx	K	p
+P	fdfix	E	fd	repatch_ex.skprx	-	FdFix	TheOfficialFloW	1.0	Homebrew games keep working after the Vita has slept.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/fd_fix.skprx	1733	34eb7b30	ur0:tai/fd_fix.skprx	K	p
+P	capunlocker	E	-	-	-	CapUnlocker	GrapheneCt	1.4	Lets games use the fourth processor core. Need for Speed Carbon needs it.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/CapUnlocker.skprx	5256	8cebed84	ur0:tai/CapUnlocker.skprx	K	p
+P	dmr	E	fw3.65	-	-	DMR	GrapheneCt	1.00	More memory for games, on firmware 3.65. Need for Speed Carbon needs it.
+F	https://github.com/GrapheneCt/DMR/releases/download/v1.00/DMR.skprx	6966	cbb4f292	ur0:tai/dmr.skprx	K	p
+P	psvshell	E	psvshell	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PSVSHELL.png	PSVshell	Electry	1.2	Run games faster, or longer on a charge: SELECT + Up in a game. Need for Speed Carbon needs it.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PSVshell.skprx	33167	ca688dc8	ur0:tai/PSVshell.skprx	K	p
+P	repatchex	E	repatch fd	-	-	rePatch reLoaded	SonicMastr	2.1	Mods and translations for your games, from ux0:rePatch.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/repatch_ex.skprx	8814	98203458	ur0:tai/repatch_ex.skprx	K	p
+P	nonpdrm	E	nonpdrm	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NONPDRM.png	NoNpDrm	TheOfficialFloW	1.2	Your own games' backups start from the memory card.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nonpdrm.skprx	3920	1040b585	ur0:tai/nonpdrm.skprx	K	p
+P	vitabtfix	E	btfix not3.60	-	-	VitaBtFix	gabew100	1.1	Newer AirPods and other Bluetooth headphones play sound.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitabtfix.skprx	8147	ab34f2aa	ur0:tai/vitabtfix.skprx	K	p
+P	vitabtfix360	T	btfix fw3.60	-	-	VitaBtFix, 3.60	gabew100	1.1	Newer AirPods and other Bluetooth headphones play sound, on firmware 3.60.
+F	https://github.com/gabew100/VitaBtFix/releases/download/v1.1/vitabtfix-3.60.skprx	8147	c905888f	ur0:tai/vitabtfix-3.60.skprx	K	p
+P	wifiturbo	E	-	-	-	vita-turbo-wifi	juanjsebgarcia	0.7.2	Faster Wi-Fi that connects again by itself. Settings > Network.
+F	https://github.com/juanjsebgarcia/vita-turbo-wifi/releases/download/v0.7.2/wifiturbo_kernel.skprx	30075	60e901e9	ur0:tai/wifiturbo_kernel.skprx	K	p
+F	https://github.com/juanjsebgarcia/vita-turbo-wifi/releases/download/v0.7.2/wifiturbo.suprx	52879	a9f4139b	ur0:tai/wifiturbo.suprx	M	p
+F	https://github.com/juanjsebgarcia/vita-turbo-wifi/releases/download/v0.7.2/wifiturbo_settings.suprx	52672	e131f018	ur0:tai/wifiturbo_settings.suprx	NPXS10015	p
+P	vitagrafix	E	-	-	-	VitaGrafix	Electry	5.0.2	Sharper pictures and more frames in many games.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VitaGrafix.suprx	27454	87bdc6f8	ur0:tai/VitaGrafix.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+F	https://raw.githubusercontent.com/Electry/VitaGrafixPatchlist/master/patchlist.txt	65166	901ed029	ux0:data/VitaGrafix/patchlist.txt	-	d
+P	vitacontrol	C	pad	-	-	VitaControl	Hydr8gon	791a80b	PS3, PS4, PS5, Xbox One and Switch Pro controllers by Bluetooth.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacontrol.skprx	10526	fba93db3	ur0:tai/vitacontrol.skprx	K	p
+P	ds34vita	C	pad	-	-	ds34vita	MERLev	1.1	PS3, PS4 and PS5 controllers, two at a time.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ds34vita.skprx	12618	9e58d7e0	ur0:tai/ds34vita.skprx	K	p
+P	ds4vita	C	pad	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/DS4VITA.png	ds4vita	xerpi	1.2	Play with a PS4 controller.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ds4vita.skprx	7401	d61110c1	ur0:tai/ds4vita.skprx	K	p
+P	ds3vita	C	pad	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/DS3VITA.png	ds3vita	xerpi	Beta 3	Play with a PS3 controller.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ds3vita.skprx	5378	6129a85e	ur0:tai/ds3vita.skprx	K	p
+P	x1vita	C	pad	-	-	X1Vita	Ibrahim778	3.3	Play with an Xbox One controller.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/X1Vita.skprx	10571	39c66c44	ur0:tai/X1Vita.skprx	K	p
+P	8bitvita	C	pad	-	-	8BitVita	Ibrahim778	1.2	Play with an 8BitDo controller.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/8BitVita.skprx	10598	0bb96537	ur0:tai/8BitVita.skprx	K	p
+P	viimote	C	pad	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/WIIMOTE.png	viimote	xerpi	1.2	Play with a Wii Remote.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/viimote.skprx	6444	ffe3bd6f	ur0:tai/viimote.skprx	K	p
+P	vixen	C	-	-	-	ViXEn	isage	2.0	Xbox 360 controllers by cable.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vixen.skprx	18064	059a2c3a	ur0:tai/vixen.skprx	K	p
+P	minivitatv	C	-	-	-	MiniVitaTV	TheOfficialFloW	Beta 0.5	Up to four controllers on one Vita, for playing together.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/minivitatv.skprx	6140	a7cca609	ur0:tai/minivitatv.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ds3.skprx	32653	981077fd	ur0:tai/ds3.skprx	K	p
+P	ds4touch	C	-	-	-	ds4touch	MERLev	1.1.3	The PS4 controller's touchpad, on PS TV and MiniVitaTV.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ds4touch.skprx	3429	7b060dc4	ur0:tai/ds4touch.skprx	K	p
+P	dsmotion	C	-	-	-	DSMotion	OperationNT414C	1.2	Motion controls with a PS3 or PS4 controller on PS TV.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/dsmotion.skprx	3656	e869fae2	ur0:tai/dsmotion.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/dsmotion.suprx	3497	a398acb7	ur0:tai/dsmotion.suprx	A	p
+P	dualsense	C	-	-	-	DualSense Driver	cuevavirus	1.0	A PS5 controller on PS TV, as if it were a PS4 one.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/dualsense-driver.skprx	9254	d88897b1	ur0:tai/dualsense-driver.skprx	K	p
+P	ds4lightbar	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VOLLIGHTBARDS4.png	DS4 Volume and Light	CallmeBK	1.3	Volume from a PS4 controller; its light shows its battery.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VolLightbarCtrlWithDS4.skprx	2132	f85a1bc3	ur0:tai/VolLightbarCtrlWithDS4.skprx	K	p
+P	tvikey	C	-	-	-	tvikey	isage	1.0	A mouse and keyboard on PS TV.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/tvikey.skprx	14812	7c8e3f54	ur0:tai/tvikey.skprx	K	p
+P	vitastick	C	usbpad	-	-	VitaStick	xerpi	0.4.1	Your Vita as a computer's controller, by cable. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitastick.skprx	3772	57cb395c	ur0:tai/vitastick.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitastick.vpk	100846	9b472824	-	-	v
+P	vitapad	C	usbpad	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VITAPAD.png	VitaPad	carlelieser	2.0.0	Your Vita as a computer's controller, touchpads too.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitapad.skprx	7471	30448876	ur0:tai/vitapad.skprx	K	p
+P	vitakeyboard	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VITAKEYBOARD.png	VitaKeyboard	MarkOfTheLand	1.1	Your Vita as a computer's keyboard. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/hidkeyboard.skprx	8516	6e8eee25	ur0:tai/hidkeyboard.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/vpks/vitakeyboard.vpk	125863	04c7b29c	-	-	v
+P	revita	C	remap	-	-	reVita	MERLev	1.0.8	Every button, touch and motion does what you want.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reVita.skprx	86609	c359f44b	ur0:tai/reVita.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+P	remapsv2	C	remap	-	-	remaPSV2	MERLev	2.0.2	Buttons moved round: START + Square in a game.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/remaPSV2.suprx	33713	f4f5893b	ur0:tai/remaPSV2.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+P	remapsv	C	remap	-	-	remaPSV	Rinnegatamante	1.1	The first button remapper.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/remaPSV.suprx	20067	b7496a2c	ur0:tai/remaPSV.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+P	turbopad	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/TURBOPAD.png	TurboPad	Yoti	0.3	Rapid fire on any button: START + Triangle.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/TurboPad.suprx	10671	26bf7c11	ur0:tai/TurboPad.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+P	mafu	C	-	-	-	MAFU-I	Rufis01	2.0 Alpha	Records what you press and plays it back.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/MAFUinput.skprx	11620	6322adb1	ur0:tai/MAFUinput.skprx	K	p
+P	analogs	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGSENHANCER.png	AnalogsEnhancer	Rinnegatamante, Yoti	1.1	Fixes drifting sticks: a dead zone you set.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogsEnhancer.skprx	6061	f4df04d1	ur0:tai/AnalogsEnhancer.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnaEnCfg.txt	20	95674903	ur0:tai/AnaEnCfg.txt	-	d
+P	stickoff	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLE.png	Sticks Off	Hack-Usagi	1.1	Both sticks off, when they're broken.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable.skprx	2556	23e8e05a	ur0:tai/AnalogStickDisable.skprx	K	p
+P	stickleft	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLELEFT.png	Left Stick Off	Hack-Usagi	1.2	The left stick off, when it's broken.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable_LeftOnly.skprx	2562	4611746a	ur0:tai/AnalogStickDisable_LeftOnly.skprx	K	p
+P	stickright	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLERIGHT.png	Right Stick Off	Hack-Usagi	1.2	The right stick off, when it's broken.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable_RightOnly.skprx	2562	3ede7a18	ur0:tai/AnalogStickDisable_RightOnly.skprx	K	p
+P	stickltor	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLELR.png	Left Stick as Right	Yoti	1.2	The left stick does the right one's job.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable_LeftToRight.skprx	2583	1a7bfb22	ur0:tai/AnalogStickDisable_LeftToRight.skprx	K	p
+P	stickrtol	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLERL.png	Right Stick as Left	Yoti	1.2	The right stick does the left one's job.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable_RightToLeft.skprx	2583	368ef96e	ur0:tai/AnalogStickDisable_RightToLeft.skprx	K	p
+P	stickswap	C	sticks	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/ANALOGDISABLESWAP.png	Sticks Swapped	Yoti	1.2	Left and right stick change places.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AnalogStickDisable_SwapLeftAndRight.skprx	2593	3b4c5ba0	ur0:tai/AnalogStickDisable_SwapLeftAndRight.skprx	K	p
+P	wdnr	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/WDNR.png	Rear Touch Off	Rinnegatamante	1.0	The touchpad on the back off.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/WDNR.suprx	2100	d096c8ba	ur0:tai/WDNR.suprx	A	p
+P	wdnf	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/WDNF.png	Front Touch Off	EchoDev, Rinnegatamante	1.0	The touch screen off, when it's broken.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/WDNF.suprx	1904	e2578384	ur0:tai/WDNF.suprx	A	p
+P	ps4link	C	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PS4LINK.png	PS4 Link Controls	nowrep	R7	Your own button layout for Remote Play.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ps4linkcontrols.suprx	2658	6510993c	ur0:tai/ps4linkcontrols.suprx	NPXS10013	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ps4linkcontrols.zip	175	441e3b51	ux0:	-	z
+P	psvshellplus	P	psvshell	-	-	PSVshellPlus	GrapheneCt	1.4	Speed, memory and frames, set from the quick menu.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PSVshellPlus_Kernel.skprx	9635	fd3be8e7	ur0:tai/PSVshellPlus_Kernel.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PSVshellPlus_Shell.suprx	27297	7e5b79bc	ur0:tai/PSVshellPlus_Shell.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PSVshell.zip	6848	e0de30bd	ur0:data/	-	z
+P	psvshellmod	P	psvshell	-	-	PSVshell Mod	RaanGi	1.4.8 Beta	PSVshell with more speeds.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PSVshell_mod.skprx	39157	bce057f9	ur0:tai/PSVshell_mod.skprx	K	p
+P	lolita500	P	lolita	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/LOLITA.png	lolita500	teakhanirons	1.0	The Vita at its fastest, always.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/lolita500.skprx	2589	17bbd4a8	ur0:tai/lolita500.skprx	K	p
+P	lolita444	P	lolita	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/LOLITA.png	lolita444	teakhanirons	0.5	The Vita at 444 MHz, always.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/lolita444.skprx	2201	4affc1de	ur0:tai/lolita444.skprx	K	p
+P	nopowerlimits	P	-	-	-	NoPowerLimits	Electry	1.1	Full brightness and Wi-Fi in demanding games.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoPowerLimits.skprx	1880	506c9852	ur0:tai/NoPowerLimits.skprx	K	p
+P	affinity	P	-	-	-	CPU Affinity Changer	GrapheneCt	2.0	The Vita's own apps use every core.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/CpuAffinityChanger.skprx	2059	0730024b	ur0:tai/CpuAffinityChanger.skprx	K	p
+P	lowmem	P	-	-	-	LowMemMode	GrapheneCt	1.2	Opens the browser and others over a big game.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/LowMemMode.suprx	1955	4d940765	ur0:tai/LowMemMode.suprx	M	p
+P	nosharedfb	P	-	-	-	NoSharedFb	GrapheneCt	1.0	Homebrew keeps its picture after sleep.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoSharedFb.suprx	1884	109db89e	ur0:tai/NoSharedFb.suprx	M	p
+P	rerescaler	P	-	-	-	reRescaler	Rinnegatamante	1.0	Smoother edges in games that run below full resolution.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reRescaler.suprx	18802	bb465f67	ur0:tai/reRescaler.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ioplus.skprx	1932	6e690008	ur0:tai/ioplus.skprx	K	p
+P	sharpscale	P	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/SHARPSCALE.png	Sharpscale	cuevavirus	1.5.0	A sharp picture on PS TV. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/sharpscale.skprx	4992	7bec02d1	ur0:tai/sharpscale.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/vpks/sharpscale_config.vpk	60300	045b2725	-	-	v
+P	vitabright	P	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VITABRIGHT.png	Vitabright	devnoname120	2.0	Darker and brighter than the slider goes.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitabright.skprx	7055	022a964a	ur0:tai/vitabright.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitabright_lut.txt	1704	a346a4be	ur0:tai/vitabright_lut.txt	-	d
+P	vflux	P	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VFLUX.png	vFlux	Applelo	0.5	Warmer colours for the evening: L + SELECT.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vFlux.suprx	7708	f3fd6b34	ur0:tai/vFlux.suprx	M	p
+P	lcdcolour	P	-	-	-	LCD Colours	cuevavirus	1.2.0	Richer colours for PSP games on a Vita 2000. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/pspemu-colour-crunch.skprx	4930	85341adb	ur0:tai/pspemu-colour-crunch.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/lcd-colour-crunch.vpk	19808	9fa5d931	-	-	v
+P	staybright	P	-	-	-	Staybright	cuevavirus	1.0.1	The screen doesn't dim by itself.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/staybright.skprx	4663	06cee21a	ur0:tai/staybright.skprx	K	p
+P	vgi	P	-	-	-	VGi	Electry	0.7	What a game does with the graphics chip: SELECT + L.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VGi.suprx	20041	fb309de3	ur0:tai/VGi.suprx	A	p
+P	quickmenuplus	H	-	-	-	Quick Menu Plus	GrayJack, cuevavirus	3.0.0	Power off, restart and a volume slider in the quick menu.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/quickmenuplus.suprx	9359	2f39af64	ur0:tai/quickmenuplus.suprx	M	p
+P	quickmenureborn	H	-	-	-	QuickMenuReborn	Ibrahim778	2.5	What the quick menu's add-ons below stand on.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QuickMenuReborn.suprx	14234	fa9d8919	ur0:tai/QuickMenuReborn.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/qmr_plugin.rco	7728	0f588786	ur0:QuickMenuReborn/qmr_plugin.rco	-	d
+P	quicklauncher	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/QUICKLAUNCHER.png	QuickLauncher	Ibrahim778	1.3	Your favourite apps in the quick menu.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QuickMenuReborn.suprx	14234	fa9d8919	ur0:tai/QuickMenuReborn.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/qmr_plugin.rco	7728	0f588786	ur0:QuickMenuReborn/qmr_plugin.rco	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QuickLauncher.suprx	6821	2dfd5aa3	ur0:QuickMenuReborn/QuickLauncher.suprx	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/quicklauncher.txt	21	72d66664	ux0:data/quicklauncher.txt	-	d
+P	qmbluetooth	H	-	-	-	vitaQmBluetooth	Robpol86	1.0.0	Your headphones connected again from the quick menu.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QuickMenuReborn.suprx	14234	fa9d8919	ur0:tai/QuickMenuReborn.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitaQmBluetooth.skprx	10508	f905490c	ur0:tai/vitaQmBluetooth.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/qmr_plugin.rco	7728	0f588786	ur0:QuickMenuReborn/qmr_plugin.rco	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitaQmBluetooth.suprx	11429	576721c5	ur0:QuickMenuReborn/vitaQmBluetooth.suprx	-	d
+P	dolcewifi	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/DOLCEWIFI.png	DolceWiFi	Ibrahim778	1.3	A Wi-Fi switch in PS TV's quick menu.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QuickMenuReborn.suprx	14234	fa9d8919	ur0:tai/QuickMenuReborn.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/qmr_plugin.rco	7728	0f588786	ur0:QuickMenuReborn/qmr_plugin.rco	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/DolceWiFi.suprx	6608	19c6d124	ur0:QuickMenuReborn/DolceWiFi.suprx	-	d
+P	nolimits	H	-	-	-	LiveArea NoLimits	devnoname120	2.1.0	50 pages and 500 bubbles on the home screen.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/livearea_nolimits.suprx	15490	f197781d	ur0:tai/livearea_nolimits.suprx	M	p
+P	noconfirm	H	-	-	-	LiveArea No Confirmation	devnoname120	1.1.0	Another app opens without asking to close the first.
+F	https://github.com/devnoname120/livearea-no-confirmation/releases/download/v1.1.0/livearea_no_confirmation.suprx	5607	a2b27a71	ur0:tai/livearea_no_confirmation.suprx	M	p
+P	shellbat	H	shellbat	-	-	Shellbat	nowrep	R10	The battery's percent at the top.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/shellbat.suprx	3014	b8b8a12c	ur0:tai/shellbat.suprx	M	p
+P	shellbatmod	H	shellbat	-	-	Shellbat Mod	devnoname120	R10	The battery's percent and the Vita's address.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/shellbat_mod.suprx	3568	3a333a73	ur0:tai/shellbat_mod.suprx	M	p
+P	shellsecbat	H	shellbat	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/SHELLSECBAT.png	ShellSecBat	OperationNT414C	10	The battery's percent, and seconds on the clock.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/shellsecbat.suprx	6839	f9376dd1	ur0:tai/shellsecbat.suprx	M	p
+P	nolockscreen	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOLOCKSCREEN.png	NoLockScreen	TheOfficialFloW	2.0	No lock screen after sleep.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nolockscreen.suprx	2043	084c2cdd	ur0:tai/nolockscreen.suprx	M	p
+P	notrophymsg	H	-	-	-	NoTrophyMsg	TheOfficialFloW	1.0	No message about another account's trophies.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/notrophymsg.suprx	1975	235bdde4	ur0:tai/notrophymsg.suprx	M	p
+P	downloadenabler	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/DOWNLOADENABLER.png	Download Enabler	TheOfficialFloW	5	The Vita's browser downloads files.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/download_enabler.suprx	3026	0a53e557	ur0:tai/download_enabler.suprx	M	p
+P	customwarning	H	-	-	-	Custom Warning	TheOfficialFloW	2	Your own words on the first screen after a restart.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/custom_warning.suprx	2953	b08d3450	ur0:tai/custom_warning.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/custom_warning.txt	6	489d446f	ur0:tai/custom_warning.txt	-	d
+P	bootsplash	H	-	-	-	Custom Boot Splash	Princess of Sleeping	1.0	Your own picture as the Vita starts. Needs Enso.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/custom_boot_splash.skprx	2069	c9ec5787	ur0:tai/custom_boot_splash.skprx	K	p
+P	fruitpeel	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/FRUITPEEL.png	Fruitpeel	cuevavirus	1.0	Any picture on the lock screen.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/fruitpeel.suprx	15568	fd02ee75	ur0:tai/fruitpeel.suprx	M	p
+P	trimpose	H	-	-	-	TransparentImpose	GrapheneCt	1.0	See through the quick menu to your game.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/TrImpose.suprx	2202	72ed507a	ur0:tai/TrImpose.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/trimpose.txt	4	0cd85a8e	ur0:data/trimpose.txt	-	d
+P	wave	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PSP2WPP.png	psp2wpp	Princess of Sleeping	1.1.4	More waves for the home screen.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/psp2wpp.suprx	10249	42685a0c	ur0:tai/psp2wpp.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/waveparam.txt	6040	d15accb5	ux0:data/waveparam.txt	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/waveparam.bin	672	20c8ec64	ux0:data/waveparam.bin	-	d
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/0.txt	8257	04b652c5	ux0:data/waveparams/0.txt	-	d
+P	dt2s	H	-	-	-	Double Tap to Sleep	joel16	1.1	Tap the top of the screen twice: the Vita sleeps.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/dt2s_statusbar.suprx	5279	51fadce9	ur0:tai/dt2s_statusbar.suprx	M	p
+P	pasteunlock	H	-	-	-	PasteUnlock	GrapheneCt	1.0	Copy and paste, all over the Vita.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/PasteUnlock.suprx	5192	854c33de	ur0:tai/PasteUnlock.suprx	M	p
+P	vshmenu	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VSHMENU.png	PSV-VSH Menu	joel16	3.4	Speed and battery over any game: L + R + START.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vsh.suprx	18872	20db832d	ur0:tai/vsh.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/kuio.skprx	2843	d26b25f8	ur0:tai/kuio.skprx	K	p
+P	sysident	H	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/SYSIDENT.png	Sysident	Princess of Sleeping	1.1	More about your Vita in its Settings.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/sysident.suprx	9076	d96175f3	ur0:tai/sysident.suprx	NPXS10015,NPXS10016	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/sysident.skprx	2235	60e80e97	ur0:tai/sysident.skprx	-	d
+P	showinfo	H	showinfo	-	-	ShowInfo	Yoti	0.6	Which game and version is running, in full.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ShowInfo.suprx	7136	9420f9c2	ur0:tai/ShowInfo.suprx	A	p
+P	showinfolite	H	showinfo	-	-	ShowInfo Lite	Yoti	0.2	Which game and version is running, in short.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ShowInfoLite.suprx	6873	a5cac382	ur0:tai/ShowInfoLite.suprx	A	p
+P	musicpremium	S	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/MUSICPREMIUM.png	Music Premium	cuevavirus	1.0.6	Your music plays on in any game.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/music_premium.skprx	6307	62a68ba7	ur0:tai/music_premium.skprx	K	p
+P	volumeprofile	S	-	-	-	Volume Profiles	cuevavirus	2.2.0	The speaker and headphones each keep their volume.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/jav.suprx	6846	a2a68c2e	ur0:tai/jav.suprx	M	p
+P	volumecontrol	S	-	-	-	Volume Control Pack	GrapheneCt	1.0	The volume from inside a game: SELECT + Right. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ModalVol.suprx	1849	c7e873f6	ur0:tai/ModalVol.suprx	A	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VolumeControl.vpk	44057	27614fc4	-	-	v
+P	noavls	S	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOAVLS.png	NoAVLS	Li	0.01	Full volume on Vitas that hold it down.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/noavls.skprx	1794	dcbae19b	ur0:tai/noavls.skprx	K	p
+P	bootsound	S	-	-	-	BootSound	teakhanirons	1.0	Your own sound as the Vita starts.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/bootsound.suprx	4875	4dfd2466	ur0:tai/bootsound.suprx	M	p
+P	quietshot	S	-	-	-	Quietshot	cuevavirus	1.0	Screenshots without the shutter's sound.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/quietshot.suprx	2048	513a6d51	ur0:tai/quietshot.suprx	M,NPXS10095	p
+P	pngshot	S	shot	-	-	pngshot	xyzz	1.3	Screenshots in full quality.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/pngshot.suprx	79623	15662801	ur0:tai/pngshot.suprx	M	p
+P	qascreenshot	S	shot	-	-	QAscreenshot	GrapheneCt	1.1	The Vita's own hidden high-quality screenshots.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/QAscreenshot.suprx	2017	e5f3d461	ur0:tai/QAscreenshot.suprx	M	p
+P	rescreeny	S	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/RESCREENY.png	reScreeny	dots_tb	1.2	Screenshots in a folder for each game.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reScreeny.suprx	2526	2cb0f15f	ur0:tai/reScreeny.suprx	NPXS10036	p
+P	trophyshot	S	-	-	-	TrophyShot	FMudanyali	1.1.1.1	A screenshot of each trophy as you win it.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/TrophyShot.suprx	5665	c96daf46	ur0:tai/TrophyShot.suprx	M	p
+P	psonescrot	S	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PSONESCROT.png	PSOneScrot	cuevavirus	0.01	Proper screenshots in PS1 games.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/psonescrot.skprx	4135	46faa10f	ur0:tai/psonescrot.skprx	K	p
+P	udcd	S	uvc	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/UDCD.png	Vita on Your PC	xerpi	1.7	The Vita's screen as a webcam, by cable (udcd_uvc).
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/udcd_uvc.skprx	6159	fa41c483	ur0:tai/udcd_uvc.skprx	K	p
+P	udcdoled	S	uvc	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/UDCD.png	Vita on Your PC, OLED	xerpi	1.7	The same for a Vita 1000, its own screen off.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/udcd_uvc_oled_off.skprx	6289	062c43e6	ur0:tai/udcd_uvc_oled_off.skprx	K	p
+P	udcdlcd	S	uvc	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/UDCD.png	Vita on Your PC, LCD	xerpi	1.7	The same for a Vita 2000, its own screen off.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/udcd_uvc_lcd_off.skprx	6294	1a3f1c6a	ur0:tai/udcd_uvc_lcd_off.skprx	K	p
+P	vitastream	S	uvc	-	-	vitastream	devnoname120	2.5	New: the Vita's screen and its sound on a PC, by cable.
+F	https://github.com/devnoname120/vitastream/releases/download/v2.5/vitastream.skprx	28440	8362a347	ur0:tai/vitastream.skprx	K	p
+F	https://github.com/devnoname120/vitastream/releases/download/v2.5/vitastream.cfg	499	3155c88f	ur0:tai/vitastream.cfg	-	d
+P	usbmidi	S	uvc	-	-	USB Audio and MIDI	Intermynd Instruments	0.2	New, an experiment: the Vita as a sound card and MIDI port.
+F	https://github.com/intermynd-instruments/psvita-usb-audio-midi/releases/download/v0.2/psvita_usb_audio_midi.skprx	20451	2266d650	ur0:tai/psvita_usb_audio_midi.skprx	K	p
+P	p4g1080	G	p4g	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PERSONA4GOLDENHD.png	Persona 4 Golden HD, 1080	Rinnegatamante	1.0.1	Persona 4 Golden drawn at 1920 x 1080, then scaled.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/p4goldenhd_1920x1080.suprx	7005	16e6c65d	ur0:tai/p4goldenhd_1920x1080.suprx	PCSG00004,PCSG00563,PCSE00120,PCSB00245,PCSH00021	p
+P	p4g720	G	p4g	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/PERSONA4GOLDENHD.png	Persona 4 Golden HD, 720	Rinnegatamante	1.0.1	Persona 4 Golden drawn at 1280 x 720, then scaled.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/p4goldenhd_1280x720.suprx	6519	ab0e81cc	ur0:tai/p4goldenhd_1280x720.suprx	PCSG00004,PCSG00563,PCSE00120,PCSB00245,PCSH00021	p
+P	catherine	G	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/CATHERINEHD.png	Catherine: Full Body HD	Rinnegatamante	1.2.0	Catherine: Full Body drawn at 1280 x 720.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/catherinefbhd.suprx	5535	b1829bcf	ur0:tai/catherinefbhd.suprx	PCSG01179	p
+P	gravityrush	G	-	-	-	Gravity Rush 544p	junminlee2004	4.0	Gravity Rush at the Vita's full resolution.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/GR544P.suprx	6450	3124150a	ur0:tai/GR544P.suprx	PCSA00011,PCSF00024,PCSD00035,PCSD00003	p
+P	nearest	G	-	-	-	Nearest Neighbour	MuxaJlbl4	1.0	Crisp pixels in all games: for pixel art.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VitaNearestNeighbour.suprx	4547	2b24ba03	ur0:tai/VitaNearestNeighbour.suprx	A	p
+P	livesky	G	-	-	-	LiveSky	Li	0.2	LiveTweet works again, with Bluesky. Its messages travel unprotected.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/LiveSky.suprx	7134	ad60494d	ur0:tai/LiveSky.suprx	PCSA00045	p
+P	vitacheat365	G	cheat not3.60	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VITACHEAT.png	VitaCheat, 3.65 and up	FinalCheat	Z06 Beta	Cheats for Vita games: L + Right. Offline games only.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat.skprx	13947	462e5634	ur0:tai/vitacheat.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat.zip	355895	e0b119f3	ux0:	-	z
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat365/vitacheat.suprx	62177	526ea926	ux0:vitacheat/vitacheat.suprx	-	x
+P	vitacheat360	G	cheat fw3.60	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VITACHEAT.png	VitaCheat, 3.60	FinalCheat	Z04 Beta	Cheats for Vita games: L + Right. Offline games only.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat360.skprx	11642	41ed7674	ur0:tai/vitacheat360.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat.zip	355895	e0b119f3	ux0:	-	z
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vitacheat360/vitacheat.suprx	78454	045cdb58	ux0:vitacheat/vitacheat.suprx	-	x
+P	dejavu	G	-	-	-	Deja vu	TheOfficialFloW	0.01	Save anywhere in a Vita game: a snapshot of its memory.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/dejavu.skprx	27332	9f283319	ur0:tai/dejavu.skprx	K	p
+P	presence	G	presence	-	-	VitaPresence	Electry	1.0.0	What you play, on your Discord profile.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/VitaPresence.skprx	3522	56283f81	ur0:tai/VitaPresence.skprx	K	p
+P	trackplug	G	-	-	-	BetterTrackPlug	fmudanyali	1.1	How long you've played each game. Brings its app.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/BetterTrackPlug.skprx	6433	d0b0c7ca	ur0:tai/BetterTrackPlug.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/vpks/BetterTrackPlug.vpk	3886799	4e252985	-	-	v
+P	infinitenet	G	-	-	-	InfiniteNet	Rinnegatamante	1.0	Games don't switch the network off.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/InfiniteNet.suprx	1768	4d001997	ur0:tai/InfiniteNet.suprx	A	p
+P	nopspemudrm	N	npe	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOPSPEMUDRM.png	NoPspEmuDrm	Li	1.06	Your own PSP and PS1 backups as bubbles.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoPspEmuDrm_kern.skprx	11265	7ef89819	ur0:tai/NoPspEmuDrm_kern.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoPspEmuDrm_user.suprx	44786	6500b991	ur0:tai/NoPspEmuDrm_user.suprx	A	p
+P	nopspemudrmark	N	npe	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOPSPEMUDRM.png	NoPspEmuDrm for ARK	Li, PSP-Arkfive	2026-06-23	The same, for those who use ARK.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoPspEmuDrm_kern_mod.skprx	12012	c55cfbe6	ur0:tai/NoPspEmuDrm_kern_mod.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoPspEmuDrm_user_mod.suprx	40798	4c89412f	ur0:tai/NoPspEmuDrm_user_mod.suprx	A	p
+P	pocketstation	N	-	-	-	PocketStation Unlocker	Li	1.1	PocketStation in all PS1 Classics.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/pocketstationunlocker.skprx	4767	bd24efcd	ur0:tai/pocketstationunlocker.skprx	K	p
+P	adrenalineusb	N	-	-	-	Adrenaline USB	isage	0.1	Pokemon-style links between PSP games and a PS2 or PS3.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/adrenaline_usb_enabler.suprx	4647	69463a6a	ur0:tai/adrenaline_usb_enabler.suprx	A	p
+P	ef2uma	N	ef0	-	-	PSP Games on uma0	ARK-4	1.0	Adrenaline sees a second card, uma0, as PSP Go memory.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ef2uma.suprx	6114	a3497f13	ur0:tai/ef2uma.suprx	NPUZ01234,SCPS10084	p
+P	ef2xmc	N	ef0	-	-	PSP Games on xmc0	ARK-4	1.0	The same with the memory card, xmc0.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ef2xmc.suprx	6114	58616a19	ur0:tai/ef2xmc.suprx	NPUZ01234,SCPS10084	p
+P	nopsmdrm	N	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOPSMDRM.png	NoPsmDrm	frangarcj	1.5	Your own PlayStation Mobile games start.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nopsmdrm.skprx	7978	0451b3ee	ur0:tai/nopsmdrm.skprx	K	p
+P	restorepsmdev	N	-	-	-	PSM Dev Restored	Li	1.06	PlayStation Mobile's developer tools work again.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/restorepsmdev.suprx	15077	f8e5d2f9	ur0:tai/restorepsmdev.suprx	PCSI00007,PCSI00009	p
+P	storagemgr	T	sd	-	-	StorageMgr	CelesteBlue, Yoti	3.4	For an SD card adapter: the card shows as uma0. Not beside another card driver.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/storagemgr.skprx	17416	8e496388	ur0:tai/storagemgr.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/storage_config.txt	17	02f89a7b	ur0:tai/	-	s
+P	usbmc	T	sd	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/USBMC.png	usbmc	yifanlu	6	A USB stick as PS TV's memory card.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/usbmc.skprx	3543	89e44e51	ur0:tai/usbmc.skprx	K	p
+P	usbmcmod	T	sd	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/USBMC.png	usbmc Mod	DevDavisNunez	2.0	The same, for PSVSD 3.1 and up.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/usbmcm.skprx	3603	38581d52	ur0:tai/usbmcm.skprx	K	p
+P	emergency	T	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/EMERGENCYMOUNT.png	EmergencyMount	teakhanirons	1.0	A way back if the Vita won't start: hold Triangle.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/EmergencyMount.skprx	12205	aff88dd7	ur0:tai/EmergencyMount.skprx	K	p
+P	repatch	T	repatch	-	-	rePatch 3.0	dots-tb	3.0	Mods for your games: the one before reLoaded.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/repatch.skprx	4645	56d22ee4	ur0:tai/repatch.skprx	K	p
+P	repatch271	T	repatch	-	-	rePatch 2.71	dots-tb	2.71	Mods for your games: for those 3.0 has trouble with.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/repatch_4.skprx	4116	d5d2f0ee	ur0:tai/repatch_4.skprx	K	p
+P	nonpdrmun	T	nonpdrm	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NONPDRM.png	NoNpDrm Unofficial	LMAN, SuleMareVientu	1.5	NoNpDrm with fixes of others.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nonpdrm_un.skprx	6823	28923b59	ur0:tai/nonpdrm_un.skprx	K	p
+P	ref00d	T	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/REFOOD_SYSCALL.png	reF00D	FAPS Team	1.1	Games made for newer firmware start.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reF00D.skprx	18858	031b1a1d	ur0:tai/reF00D.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/keys.bin	5636	d7582fbe	ur0:tai/keys.bin	-	d
+P	0syscall6	T	fw3.65	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/REFOOD_SYSCALL.png	0syscall6	SKGleba	1.3	Games made for newer firmware start, on 3.65.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/0syscall6.skprx	3374	da05f49b	ur0:tai/0syscall6.skprx	K	p
+P	reauth	T	-	-	-	reAuth	cuevavirus	1.0	The PlayStation Store and signing in, on 3.60 to 3.65. Needs Enso.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reAuth.skprx	6205	c42994b3	ur0:tai/reAuth.skprx	K	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reAuth.zip	310956	fd0e5484	ur0:data/	-	z
+P	notrpdrm	T	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/NOTRPDRM.png	NoTrpDrm	Rinnegatamante	1.1	Trophies in homebrew games.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/NoTrpDrm.suprx	5092	d11de996	ur0:tai/NoTrpDrm.suprx	M	p
+P	dolcepolce	T	-	-	-	DolcePolce	Li	1.0	Every game starts on PS TV.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/DolcePolce.suprx	2682	3369f6f1	ur0:tai/DolcePolce.suprx	M	p
+P	reskype	T	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/RESKYPE.png	reSkype	Li	1.0	The Skype app opens on 3.65 and up.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/reSkype.suprx	1650	0baab9ab	ur0:tai/reSkype.suprx	M	p
+P	autoboot	T	-	-	-	AutoBoot	Rinnegatamante	1.2	An app opens as the Vita starts (3.60, 3.65). Launcher Mode does this for CoverFlow Vita.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AutoBoot.suprx	4801	96aca7bb	ur0:tai/AutoBoot.suprx	M	p
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/AutoBoot.zip	451	7c623940	ux0:	-	z
+P	noled	T	-	-	-	noled	reprep, falkenhawk	2.2	The PS button's light off.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/noled.skprx	5351	3c39117c	ur0:tai/noled.skprx	K	p
+P	nosleep	T	-	-	-	nosleep	NamelessGhoul0	1.1	The Vita never sleeps by itself.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nosleep.skprx	1679	48177849	ur0:tai/nosleep.skprx	K	p
+P	usbdisable	T	-	-	-	USBDisable	Ibrahim778	3.03	No message when a computer's cable goes in.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/USBDisable.suprx	5065	23330361	ur0:tai/USBDisable.suprx	M	p
+P	ftpeverywhere	T	ftp	-	-	ftpeverywhere	teakhanirons	1.0	Your files over Wi-Fi, always. Anyone on your network can get in.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ftpeverywhere.suprx	18006	2b650ebd	ur0:tai/ftpeverywhere.suprx	M	p
+P	vitacompanion	T	ftp	-	-	vitacompanion	devnoname120	1.13	FTP and commands for developers. Anyone on your network can get in.
+F	https://github.com/devnoname120/vitacompanion/releases/download/1.13/vitacompanion.suprx	52953	949ac255	ur0:tai/vitacompanion.suprx	M	p
+F	https://github.com/devnoname120/vitacompanion/releases/download/1.13/vitacompanion_kernel.skprx	15604	cda0342a	ur0:tai/vitacompanion_kernel.skprx	K	p
+P	vita3g	T	-	-	-	3G Off	VictorGamer072YT	1.0	A 3G Vita behaves as a Wi-Fi one.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vita3g-disable.suprx	4509	46f0321e	ur0:tai/vita3g-disable.suprx	A	p
+P	vshpatch	T	-	-	-	vshPatch	Li	1.0	Changes to the Vita's own apps, from ux0:vshPatch.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/vshPatch.skprx	4846	9f618618	ur0:tai/vshPatch.skprx	K	p
+P	resavedata	T	-	-	-	reSavedata	Princess of Sleeping	1.0	Saved games kept open, to copy and change.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/resavedata.skprx	6246	ce09ab41	ur0:tai/resavedata.skprx	K	p
+P	videodebug	T	-	-	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/screenshots/VIDEODEBUG.png	VideoDebug	Li	1.0	The Videos app's hidden debug mode.
+F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/videoDebug.skprx	1957	055fa8e6	ur0:tai/videoDebug.skprx	K	p

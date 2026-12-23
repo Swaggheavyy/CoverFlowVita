@@ -2,17 +2,56 @@
 
 **The coolest thing on your PS Vita: your whole game library as real 3D cases, and everything a homebrew Vita needs, in one app.**
 
-### [⬇ Download CoverFlow Vita v1.1](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.11](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 CoverFlow Vita will always be free. If you enjoy it, feel free to support me on
-[Ko-fi](https://ko-fi.com/swaggheavyy). Made by **SwaggHeavyy**.
+[Ko-fi](https://ko-fi.com/swaggheavyy), or pick up a skin in the Flow Store. Made by **SwaggHeavyy**.
 Got a PS3 or a PSP too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/CoverFlowPro) and
 [Cover Flow PSP](https://github.com/Swaggheavyy/CoverFlowPSP). Show off your setup, share ideas or get help in the
 [Swagg Hub Discord](https://discord.gg/55SW5jUHv7).
 
-![Liquid Glass: the cover flow, Play, and a tooltip for new users](docs/screenshots/liquid-glass.png)
+![Your PS Vita library as real 3D cases](docs/screenshots/v1.11-coverflow.png)
 
-### What's new in 1.1
+### What's new in 1.11: Flow Park
+
+**There's a whole game in your launcher now.** Flow Park is an island for your own character, torn away from a country
+called Flow State. The people who live there know who did it, and he isn't done.
+
+| | |
+|---|---|
+| ![Flow Park: Captain Marlo has a story to tell, and a portal has opened in the water](docs/screenshots/v1.11-flow-park.png) | ![Captain Marlo: "Easy now. You just washed in, didn't you?"](docs/screenshots/v1.11-story.png) |
+| ![Gorzamoth, the third boss](docs/screenshots/v1.11-boss-gorzamoth.png) | ![The fight against Gorzamoth, damage numbers flying](docs/screenshots/v1.11-boss-fight.png) |
+| ![Jet Lag, faster than your eyes](docs/screenshots/v1.11-boss-jet-lag.png) | ![The hoverboard chase after Jet Lag](docs/screenshots/v1.11-boss-chase.png) |
+| ![Wave Riders, a jet ski race](docs/screenshots/v1.11-wave-riders.png) | ![The Crater, one of two arenas](docs/screenshots/v1.11-arena.png) |
+| ![Flow Golf](docs/screenshots/v1.11-golf.png) | ![Make your character: body, face, hair, clothes](docs/screenshots/v1.11-character.png) |
+
+- **Your character**: body, face, hair, clothes, auras, pets. Draw your own shirt.
+- **A story** that opens up as you level up.
+- **Five boss fights**, each with an arena, music and an entrance of its own.
+- **Mini games**: jet ski racing, golf, table tennis, arm wrestling, 100 metres, an arcade played with your own covers.
+- **Two arenas**, training, weapons, an old mine, presents every day, and secrets to find.
+
+**Two skins that change everything**
+
+| | |
+|---|---|
+| ![Overworld](docs/screenshots/v1.11-overworld.png)<br>**Overworld** | ![Desktop 98](docs/screenshots/v1.11-desktop98.png)<br>**Desktop 98** |
+
+**And the rest**
+
+![Every console next to each other in All](docs/screenshots/v1.11-all-consoles.png)
+
+- **Around 100 consoles and computers**, each with its own cases.
+- **Emulator Store**: emulators, plugins and free homebrew games, installed for you.
+- **Flow Store**: skins, flow styles, intros, keyboards, music. Optional extras; the app itself stays free.
+- **Your own covers**: search the web or pick a picture. Rename any game.
+- **DS and 3DS games** are recognised by the game itself, and covers are found for far more games.
+- **An account**, if you like, that keeps your things. All sounds and music mixed anew.
+- **Anonymous counts**: once a week the app sends a few numbers (country, console, language, card size, how many games
+  each console has, which skins, emulators and features are used, your Flow Park level), so it's clear what to build next. No names, no
+  accounts, not which games. Settings > System > Share Statistics turns it off.
+
+### From 1.1
 
 | | |
 |---|---|
@@ -33,7 +72,7 @@ Got a PS3 or a PSP too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/Cove
 - **A battery ring** in the top bar (with a charging animation). The clock and globe take your UI colour, and the top
   bar fades back when you leave it alone.
 - **Tooltips point** at what they're talking about, and **NEW stickers** show what's new until you've found it.
-- **Send Feedback** from Settings > System. The **Emulator Store** is coming soon.
+- **Send Feedback** from Settings > System.
 - **Nothing else to install.** The shaders come ready-made (no shader compiler needed), and everything Launcher Mode
   needs is inside the VPK.
 
@@ -75,12 +114,12 @@ installs its own parts.
   disc or cartridge inside. In **All**, every case keeps its real size next to the others.
 - **Every game gets its cover**, downloaded on the Vita itself. Homebrew uses its own LiveArea art when there's
   nothing online.
-- **Two interfaces.** *Liquid Glass*: made for your finger, with glass that flows like a droplet of water between
+- **Two interfaces, and two skins.** *Liquid Glass*: made for your finger, with glass that flows like a droplet of water between
   tabs, pages and choices. *Crossbar*: the PS3's menus, on the d-pad. Switch any time in Settings > Look.
-- **Nine flow styles**, from a classic cover flow to a halo carousel, Big Screen and Lineup.
+- **Twelve flow styles**, from a classic cover flow to a halo carousel, Big Screen and Lineup.
 - **Starts your games straight away** in RetroArch, Adrenaline, DSVita and other emulators, or the game's own bubble.
 - **A file manager**: copy, move, rename and delete, install VPKs, and an FTP server (SELECT).
-- **Make it yours**: 14 backgrounds (or each game's own art), 12 UI colours, 8 sound styles, ambient music
+- **Make it yours**: 20 backgrounds (or each game's own art), 12 UI colours, 8 sound styles, ambient music
   stations or your own MP3s, 21 languages.
 - **Performance, Balanced or Battery Saver**: choose how hard the Vita works.
 - **Tooltips** show a new user what each button does. They're on for the first start and turn themselves off after.
@@ -105,7 +144,7 @@ Every face button and shoulder button can be given another job in Settings > Con
 
 ## Thanks
 
-vitaGL (Rinnegatamante), VitaSDK, stb (Sean Barrett), minimp3 (lieff), Inter (Rasmus Andersson). Covers come from
+vitaGL (Rinnegatamante), VitaSDK, stb (Sean Barrett), minimp3 (lieff), Inter (Rasmus Andersson), libwebp, libjpeg-turbo, curl. Covers come from
 libretro-thumbnails, the LaunchBox Games Database, GameTDB and other public sets, downloaded on your console:
 no covers or games are included. Classic Flow, Big Screen and Lineup follow RetroFlow's views.
 
