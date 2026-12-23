@@ -2,7 +2,7 @@
 
 **The coolest thing on your PS Vita: your whole game library as real 3D cases, and everything a homebrew Vita needs, in one app.**
 
-### [⬇ Download CoverFlow Vita v1.11](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.12](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 CoverFlow Vita will always be free. If you enjoy it, feel free to support me on
 [Ko-fi](https://ko-fi.com/swaggheavyy), or pick up a skin in the Flow Store. Made by **SwaggHeavyy**.
@@ -12,7 +12,9 @@ Got a PS3 or a PSP too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/Cove
 
 ![Your PS Vita library as real 3D cases](docs/screenshots/v1.11-coverflow.png)
 
-### What's new in 1.11: Flow Park
+**1.12** is a small bug fix: RetroArch's folder names are recognised, and a game's case follows the category you choose.
+
+### New: Flow Park
 
 **There's a whole game in your launcher now.** Flow Park is an island for your own character, torn away from a country
 called Flow State. The people who live there know who did it, and he isn't done.
