@@ -4,7 +4,7 @@
 
 **Your whole PS Vita library as real 3D cases, and everything a homebrew Vita needs, in one app. Free forever.**
 
-### [⬇ Download CoverFlow Vita v1.23](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.25](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 | | |
 |---|---|
@@ -20,33 +20,35 @@
 - **File manager**: copy, move, rename, delete, install VPKs, FTP
 - **Web browser**, music, and a quick menu on the PS button
 - **Launcher Mode**: replaces the LiveArea, games start straight from the app
+- **Cleanup, System Optimizer, Battery Health**: frees space, finds the right plugins, checks the battery
 - **Flow Park**: a game inside the app, with a story, five bosses and mini games
 - **Skins**: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras
 - **21 languages**, twelve flow styles, 60 frames a second
 - **Your own covers**, and rename any game
 - **An optional account** that keeps your things
 
-## New in 1.23
+## New in 1.25
+
+| | |
+|---|---|
+| ![Battery Health](docs/screenshots/v1.25-battery-health.png) | ![Cleanup](docs/screenshots/v1.25-cleanup.png) |
+| ![System Optimizer](docs/screenshots/v1.25-optimizer.png) | ![Storage](docs/screenshots/v1.25-storage.png) |
 
 ### New
-- **Achievement tree**: everything there is to unlock, and how far you are
-- **Loading screen** for big libraries: your covers fill a shelf as they come
-- **Browser**: videos play full screen, pictures and files can be saved
-- A case you turned swirls back to its front
-- New pixel icons in Desktop 98, new buttons in Overworld
-
-### Faster
-- **Covers arrive two to three times as fast**, the one you're looking at first
-- **Thousands of games stay smooth**: tested with 5,000
-- **Battery Saver** really runs at 30 frames now, so it saves power
+- **Battery Health**: charge cycles, how much it still holds, how long that lasts
+- **Cleanup**: finds what your Vita can do without. You choose what goes
+- **System Optimizer**: finds the plugins that suit your Vita and your games, and installs them
+- **Ultra Mode**: 500 MHz, here and in the game you start. It's an overclock: off until you turn it on, and off again when you leave the game
+- **Find Games & Covers**: at every start, only while it charges, or only when you say so
+- **Storage & Battery**: a new page in Settings > System with all of it
 
 ### Fixed
-- **RetroArch**: its download in the Emulator Store works again, and the app tells you when yours can't play a console
-- Websites look the way they should
-- 3DS: missing covers and games are found, Azahar's included
-- Covers never fill up your memory card
-- Favorites, names and categories stay when a memory card is taken out
-- Settings are tidier, with fewer pages
+- **Tired batteries**: some Vitas said they were empty and switched off at 60 %. The app notices now, and takes it easy
+- **100 Metres**, golf, jet skis, bikes and table tennis show your result and tickets, and Play Again works
+- The alien: every hairstyle and hat fits
+- Your stats count your games at once
+- The Memory Card page runs smoothly on big cards
+- Flow Park is there at once after a long sleep
 
 ## Install
 
