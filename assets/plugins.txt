@@ -318,9 +318,9 @@ P	nosleep	T	-	-	-	nosleep	NamelessGhoul0	1.1	The Vita never sleeps by itself.
 F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/nosleep.skprx	1679	48177849	ur0:tai/nosleep.skprx	K	p
 P	usbdisable	T	-	-	-	USBDisable	Ibrahim778	3.03	No message when a computer's cable goes in.
 F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/USBDisable.suprx	5065	23330361	ur0:tai/USBDisable.suprx	M	p
-P	ftpeverywhere	T	ftp	-	-	ftpeverywhere	teakhanirons	1.0	Your files over Wi-Fi, always. Anyone on your network can get in.
+P	ftpeverywhere	T	ftp idle	-	-	ftpeverywhere	teakhanirons	1.0	Keeps Wi-Fi busy all the time: it costs battery. The File Manager's FTP is there when you need it.
 F	https://raw.githubusercontent.com/ONElua/AutoPlugin2/03c638f3edd740cc586aa46388183f4b4a4598a5/AUTOPLUG2/resources/plugins/ftpeverywhere.suprx	18006	2b650ebd	ur0:tai/ftpeverywhere.suprx	M	p
-P	vitacompanion	T	ftp	-	-	vitacompanion	devnoname120	1.13	FTP and commands for developers. Anyone on your network can get in.
+P	vitacompanion	T	ftp idle	-	-	vitacompanion	devnoname120	1.13	Only for developers. Keeps Wi-Fi busy all the time: it costs battery and speed.
 F	https://github.com/devnoname120/vitacompanion/releases/download/1.13/vitacompanion.suprx	52953	949ac255	ur0:tai/vitacompanion.suprx	M	p
 F	https://github.com/devnoname120/vitacompanion/releases/download/1.13/vitacompanion_kernel.skprx	15604	cda0342a	ur0:tai/vitacompanion_kernel.skprx	K	p
 P	vita3g	T	-	-	-	3G Off	VictorGamer072YT	1.0	A 3G Vita behaves as a Wi-Fi one.

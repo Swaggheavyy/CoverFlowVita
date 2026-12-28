@@ -4,7 +4,7 @@
 
 **Your whole PS Vita library as real 3D cases, and everything a homebrew Vita needs, in one app. Free forever.**
 
-### [⬇ Download CoverFlow Vita v1.25](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.27](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 | | |
 |---|---|
@@ -17,38 +17,45 @@
 - **RetroArch support**: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too
 - **Plugin downloader**: Vita plugins, installed for you
 - **Emulator Store**: emulators and free homebrew games, installed for you
-- **File manager**: copy, move, rename, delete, install VPKs, FTP
+- **File manager**: copy, move, rename, delete, unpack archives, install VPKs, FTP
 - **Web browser**, music, and a quick menu on the PS button
 - **Launcher Mode**: replaces the LiveArea, games start straight from the app
 - **Cleanup, System Optimizer, Battery Health**: frees space, finds the right plugins, checks the battery
-- **Flow Park**: a game inside the app, with a story, five bosses and mini games
+- **Flow Park**: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games
 - **Skins**: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras
 - **21 languages**, twelve flow styles, 60 frames a second
 - **Your own covers**, and rename any game
 - **An optional account** that keeps your things
 
-## New in 1.25
+## New in 1.27
 
 | | |
 |---|---|
-| ![Battery Health](docs/screenshots/v1.25-battery-health.png) | ![Cleanup](docs/screenshots/v1.25-cleanup.png) |
-| ![System Optimizer](docs/screenshots/v1.25-optimizer.png) | ![Storage](docs/screenshots/v1.25-storage.png) |
+| ![New characters](docs/screenshots/v1.27-characters.png) | ![The Wilderness](docs/screenshots/v1.27-wilderness.png) |
+| ![The storyline goes on](docs/screenshots/v1.27-story.png) | ![Crash Isle](docs/screenshots/v1.27-crash-isle.png) |
 
-### New
-- **Battery Health**: charge cycles, how much it still holds, how long that lasts
-- **Cleanup**: finds what your Vita can do without. You choose what goes
-- **System Optimizer**: finds the plugins that suit your Vita and your games, and installs them
-- **Ultra Mode**: 500 MHz, here and in the game you start. It's an overclock: off until you turn it on, and off again when you leave the game
-- **Find Games & Covers**: at every start, only while it charges, or only when you say so
-- **Storage & Battery**: a new page in Settings > System with all of it
+### New in Flow Park
+- **New characters**: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now
+- **The storyline goes on**: what happened to Flow State, and who's behind it
+- **The Wilderness**: break rocks, forge weapons, explore caves. The deeper you go, the rarer the rock. Get beaten and your things stay where you fell
+- **Crash Isle**: a crashed saucer, and a new signal every day
+- **Armour, shields, shoes**: ten of each, and they fit every body
+- **Swag meter**: your fit gives you power and an aura. Fighting uses it up
+- **Hoverboard**: over the houses, the sea and the whole Wilderness
+- **Jewellery**: chains and iced-out glasses. They only do one thing: shine
+- **Boosts**: coffee, Blink, Ogre, Swagg Juice and more, each in three strengths
+- **A new inventory**: what you wear, what you carry, what there is to unlock
+- **The golden case**: Flow Park has a case of its own in your library. Open it
+- **The Flow Store, straight from the park**: tap your money
 
-### Fixed
-- **Tired batteries**: some Vitas said they were empty and switched off at 60 %. The app notices now, and takes it easy
-- **100 Metres**, golf, jet skis, bikes and table tennis show your result and tickets, and Play Again works
-- The alien: every hairstyle and hat fits
-- Your stats count your games at once
-- The Memory Card page runs smoothly on big cards
-- Flow Park is there at once after a long sleep
+### New in the app
+- **Lists of your own**: and your games in any order you like
+- **Choose what shows**: in the flow, where, and which emulator starts it
+- **Files**: unpacks archives, and any folder can be searched for games
+- **Power**: sleep, restart and power off from the Settings
+- **Your balance**: top it up once with your phone, then buy with one button
+- **Swagg Hub, our Discord**: join from the app. Every gamertag is one of a kind now
+- **Languages**: the story, the achievements and every message are translated now
 
 ## Install
 
@@ -87,7 +94,7 @@ Every face button and shoulder button can be given another job in Settings > Con
 
 ## Thanks
 
-vitaGL (Rinnegatamante), VitaSDK, stb (Sean Barrett), minimp3 (lieff), Inter (Rasmus Andersson), libwebp, libjpeg-turbo, curl. Covers come from
+vitaGL (Rinnegatamante), VitaSDK, stb (Sean Barrett), minimp3 (lieff), Inter (Rasmus Andersson), libwebp, libjpeg-turbo, curl, libarchive (Tim Kientzle and others), bzip2, liblzma. Covers come from
 libretro-thumbnails, the LaunchBox Games Database, GameTDB and other public sets, downloaded on your console:
 no covers or games are included. Classic Flow, Big Screen and Lineup follow RetroFlow's views.
 

@@ -13,7 +13,7 @@ You may change them and use CoverFlow Vita with your version: [relink/](relink/)
 licences' texts.
 
 CoverFlow 5's code, cases, sounds, music and backgrounds. stb_image, stb_truetype and stb_dxt (Sean Barrett, public domain),
-minimp3 (lieff, CC0), Inter (Rasmus Andersson, SIL OFL 1.1), libwebp (Google, BSD), libjpeg-turbo (BSD), curl and OpenSSL. The Emulator Store's plugins are their makers', named beside
+minimp3 (lieff, CC0), Kokoro-82M (hexgrad, Apache 2.0: the voice of Flow Park's narrator), Jingle Bells (J. Pierpont, 1857), Inter (Rasmus Andersson, SIL OFL 1.1), libwebp (Google, BSD), libjpeg-turbo (BSD), curl and OpenSSL, libarchive (Tim Kientzle and others, BSD), bzip2 (Julian Seward) and liblzma (public domain). The Emulator Store's plugins are their makers', named beside
 each; most are fetched from [AutoPlugin 2](https://github.com/ONElua/AutoPlugin2) (ONElua), which collected them. How to have the Vita join its saved
 networks: [vita-turbo-wifi](https://github.com/juanjsebgarcia/vita-turbo-wifi) (Juan Garcia Alvite, MIT). Covers from HexFlow's cover set, xlenore's sets, the LaunchBox Games Database, GameTDB,
 libretro-thumbnails, Steam, the App Store, Wikipedia and the Internet Archive, downloaded on your console. The tab bar's PS Vita, Nintendo DS, Nintendo 3DS, SNES and
