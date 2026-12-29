@@ -4,12 +4,12 @@
 
 **Your whole PS Vita library as real 3D cases, and everything a homebrew Vita needs, in one app. Free forever.**
 
-### [⬇ Download CoverFlow Vita v1.27](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.28](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 | | |
 |---|---|
-| ![Your library as real 3D cases](docs/screenshots/v1.11-coverflow.png) | ![Two of the skins](docs/screenshots/v1.11-skins.png) |
-| ![Flow Park and one of its bosses](docs/screenshots/v1.11-flow-park-boss.png) | ![Make your character](docs/screenshots/v1.11-character.png) |
+| ![Your library as real 3D cases](docs/screenshots/store-1-library.png) | ![Two of the skins: Overworld and Desktop 98](docs/screenshots/store-2-skins.png) |
+| ![An open case, in Crossbar](docs/screenshots/store-3-open-case.png) | ![Flow Park and one of its bosses](docs/screenshots/store-4-flow-park.png) |
 
 ## What you get
 
@@ -23,9 +23,31 @@
 - **Cleanup, System Optimizer, Battery Health**: frees space, finds the right plugins, checks the battery
 - **Flow Park**: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games
 - **Skins**: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras
-- **21 languages**, twelve flow styles, 60 frames a second
-- **Your own covers**, and rename any game
+- **25 languages**, twelve flow styles, 60 frames a second
+- **Your own covers and wallpapers**, and rename any game
+- **Apps and Games**: everything on your Vita in one list. Hide it, uninstall it, change its emulator
+- **Flow Stats**: your favorite game, and how long you've played each one
+- **Backup**: settings and artwork, on your memory card and with your account
 - **An optional account** that keeps your things
+
+## New in 1.28
+
+| | |
+|---|---|
+| ![The game flies out of its case](docs/screenshots/v1.28-start-animation.png) | ![Flow Stats](docs/screenshots/v1.28-flow-stats.png) |
+| ![Apps and Games](docs/screenshots/v1.28-apps-and-games.png) | ![Hide or uninstall](docs/screenshots/v1.28-hide-or-uninstall.png) |
+
+- **Start animation**: the game flies out of its case at you. You can turn it off
+- **Updates install by themselves**: Settings > Updates
+- **Apps and Games**: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it
+- **Hide or uninstall a game** right in the flow: hold it, then the button on its corner
+- **Flow Stats**: your favorite game, and how long you've played each one. Only you see it
+- **Backup**: settings, lists and artwork, on your memory card and with your account
+- **Your emulator, your core**: for a console or for one game. ReBOX works too
+- **Get Wallpapers**: from the web, or a picture of your own
+- **The clock**: set it from here, with 12 or 24 hours
+- **日本語, 한국어, 简体中文, 繁體中文**
+- **Fixed**: Game Art shows behind your cases again
 
 ## New in 1.27
 
