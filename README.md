@@ -4,7 +4,7 @@
 
 **Your whole PS Vita library as real 3D cases, and everything a homebrew Vita needs, in one app. Free forever.**
 
-### [⬇ Download CoverFlow Vita v1.28](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
+### [⬇ Download CoverFlow Vita v1.29](../../releases/latest) &nbsp;·&nbsp; [☕ Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/55SW5jUHv7) &nbsp;·&nbsp; [▶ YouTube](https://www.youtube.com/@SwaggHeavyy)
 
 | | |
 |---|---|
@@ -15,27 +15,42 @@
 
 - **Your games as real 3D cases**: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers
 - **RetroArch support**: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too
+- **Two homepages**: Cover Flow in twelve styles, or Flow Deck
 - **Plugin downloader**: Vita plugins, installed for you
 - **Emulator Store**: emulators and free homebrew games, installed for you
 - **File manager**: copy, move, rename, delete, unpack archives, install VPKs, FTP
-- **Web browser**, music, and a quick menu on the PS button
+- Web browser, music, and a quick menu on the PS button
 - **Launcher Mode**: replaces the LiveArea, games start straight from the app
 - **Cleanup, System Optimizer, Battery Health**: frees space, finds the right plugins, checks the battery
 - **Flow Park**: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games
 - **Skins**: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras
-- **25 languages**, twelve flow styles, 60 frames a second
-- **Your own covers and wallpapers**, and rename any game
-- **Apps and Games**: everything on your Vita in one list. Hide it, uninstall it, change its emulator
-- **Flow Stats**: your favorite game, and how long you've played each one
+- 25 languages, 60 frames a second
+- Your own covers and wallpapers, and rename any game
+- **Apps and Stats**: everything on your Vita in one list. Hide it, uninstall it, change its emulator, and see how long you've played each game
 - **Backup**: settings and artwork, on your memory card and with your account
-- **An optional account** that keeps your things
+- An optional account that keeps your things
 
-## New in 1.28
+## New in 1.29
 
 | | |
 |---|---|
-| ![The game flies out of its case](docs/screenshots/v1.28-start-animation.png) | ![Flow Stats](docs/screenshots/v1.28-flow-stats.png) |
-| ![Apps and Games](docs/screenshots/v1.28-apps-and-games.png) | ![Hide or uninstall](docs/screenshots/v1.28-hide-or-uninstall.png) |
+| ![Flow Deck](docs/screenshots/v1.29-flow-deck.png) | ![Flow Deck in Overworld](docs/screenshots/v1.29-flow-deck-overworld.png) |
+| ![Flow Deck in Desktop 98](docs/screenshots/v1.29-flow-deck-98.png) | ![The lock screen](docs/screenshots/v1.29-lock-screen.png) |
+
+- **Flow Deck, a new homepage**: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI
+- **Flow Deck in the skins**: built of blocks in Overworld, a desktop full of windows in Desktop 98
+- **A game for you**: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one
+- **Lock screen**: its own picture, and the clock where you want it. Settings > Look > Lock Screen
+- **Favorites**: a star in the corner of the screen. Tap it, or push the left stick down
+- **Emulator Store**: search it with Square, through every section
+- **Make a case your own**: a picture for the game card and the back, or the game's description from Steam or Wikipedia
+- **Bubbles**: choose which round buttons are there. Settings > Look
+- **Tidier Settings**: fewer rows, and Apps and Stats are one page
+- **Fixed for big libraries**: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading
+
+**Not using Launcher Mode yet?** Your Vita starts straight into CoverFlow Vita, and closing a game brings you back to it. Turn it on in Settings > System.
+
+## New in 1.28
 
 - **Start animation**: the game flies out of its case at you. You can turn it off
 - **Updates install by themselves**: Settings > Updates
@@ -50,11 +65,6 @@
 - **Fixed**: Game Art shows behind your cases again
 
 ## New in 1.27
-
-| | |
-|---|---|
-| ![New characters](docs/screenshots/v1.27-characters.png) | ![The Wilderness](docs/screenshots/v1.27-wilderness.png) |
-| ![The storyline goes on](docs/screenshots/v1.27-story.png) | ![Crash Isle](docs/screenshots/v1.27-crash-isle.png) |
 
 ### New in Flow Park
 - **New characters**: Yung Bella, Swag Soldjah, Bert, Big Gucci, Big Smoke, Captain Marlo and Golden Marlo, with real textures. Mochi, Rex Neon and Vera Vinyl are free now
@@ -92,7 +102,7 @@ Needs a homebrew-enabled PS Vita or PS TV (HENkaku / Ensō). Nothing else.
 - **RetroArch**: put your games in `ux0:roms`, in folders with the console's name. RetroArch's own names work too, like `Nintendo - Game Boy Advance`, and so do zipped games
 - **Some consoles need a BIOS** in RetroArch's system folder. RetroArch tells you when one is missing
 - **No games or covers are included.** Covers are downloaded on your Vita
-- **Anonymous counts**: once a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games. If you turned this off in an earlier version, it stays off
+- **Anonymous counts**: once a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, whether Launcher Mode is on, Flow Park level). No names, no accounts, not which games. If you turned this off in an earlier version, it stays off
 - **There's something hidden in the Apps tab.** Try opening CoverFlow Vita's own bubble 😉
 
 ## Also by SwaggHeavyy
